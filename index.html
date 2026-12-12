@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Ruben Sibarani</title>
+<meta name="claude:search" content="A one-page personal portfolio website for an Information Technology student focused on backend web development and API integration, with English headings and Indonesian captions. Poster-style hero with an arched photo between the words PORT and FOLIO, then about, skills, experience, education, languages and contact cards. Warm beige and charcoal palette with condensed bold headings and handwritten accents, like a creator portfolio or résumé site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Mrs+Saint+Delafield&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme]{color-scheme:light;--bg:#E9E3DC;--card:#F4EFEA;--tint:#DED5CB;--slot:#D6CBBF;--stat:#E3D6CB;--ink:#2A2522;--soft:#5A514B;--lab:#6A6058;--line:#DDD3C8;--white:#FFFFFF;--acc:#3F6B4F}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+a{color:var(--ink);text-decoration:none}a:hover{color:var(--acc)}
+.page{width:100%;padding:0 clamp(16px,3vw,48px) 28px;display:flex;flex-direction:column;gap:16px}
+.card{background:var(--card);border-radius:6px;padding:clamp(20px,2.5vw,36px)}
+h2{margin:0;font:400 clamp(32px,3vw,44px)/1 Anton,Impact,sans-serif}
+.lab{font-size:11px;letter-spacing:2px;font-weight:600;color:var(--lab)}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.it{color:var(--soft);font-style:italic;font-size:14px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== GAYA FOTO =====
+   .photo = foto utama (lengkung) di bagian atas
+   .pol   = foto kedua (gaya polaroid) di bagian "Who Am I"
+   .shot  = gambar/screenshot proyek di bagian "Experience"
+   Kalau kotak diganti <img>, gambar otomatis terpotong rapi (object-fit: cover). */
+.photo img,.shot img{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
+/* Foto kedua dikunci ke ukuran polaroid, jadi foto sebesar apa pun tidak melebar */
+.pol img{width:170px;height:200px;max-width:none;object-fit:cover;display:block}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px)}
+nav div{margin:0 clamp(16px,3vw,48px);display:flex;justify-content:space-around;border-bottom:1px solid #CFC6BC;overflow-x:auto}
+nav a{flex:none;font-size:12px;letter-spacing:2px;font-weight:600;padding:16px 10px;white-space:nowrap}
+@media(max-width:760px){nav div{justify-content:flex-start}}
+</style>
+<nav aria-label="Navigasi utama"><div>
+<a href="#about">ABOUT · TENTANG</a>
+<a href="#skills">SKILLS · KEAHLIAN</a>
+<a href="#experience">EXPERIENCE · PENGALAMAN</a>
+<a href="#certificates">CERTIFICATES · SERTIFIKAT</a>
+<a href="#education">EDUCATION · PENDIDIKAN</a>
+<a href="#contact">CONTACT · KONTAK</a>
+</div></nav>
+
+<div class="page">
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(240px,26vw,440px) minmax(0,1fr);align-items:end;gap:24px;background:var(--tint);border-radius:6px;padding:clamp(24px,3vw,48px) clamp(24px,3vw,48px) 0;margin-top:16px;min-height:calc(100vh - 90px);overflow:hidden}
+.name{font-family:'Mrs Saint Delafield',cursive;font-size:clamp(80px,8vw,150px);line-height:.9}
+.big{font:400 clamp(84px,9.5vw,180px)/.9 Anton,sans-serif;letter-spacing:-1px}
+.hl,.hr{display:flex;flex-direction:column;gap:6px;padding-bottom:clamp(24px,3vw,48px)}
+.hl p{margin:14px 0 0;font-size:clamp(15px,1.1vw,18px);max-width:400px}
+.hl .it{margin:0;font-size:clamp(13px,1vw,16px)}
+.photo{width:100%;aspect-ratio:300/360;background:#CBBFB2;border-radius:999px 999px 0 0;display:grid;place-items:center;font:400 88px Anton,sans-serif;color:#F4EFEA;overflow:hidden}
+.hr{align-items:flex-end;text-align:right}
+.hr h1{margin:0;font:400 clamp(30px,3.2vw,60px)/1 Anton,sans-serif;letter-spacing:.5px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:clamp(13px,1vw,16px);color:var(--acc)}
+.soc{display:flex;gap:10px;margin-top:16px}
+.soc a{width:46px;height:46px;border-radius:50%;background:#2A2522;display:grid;place-items:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0;padding:24px 20px 0;text-align:center;justify-items:center}.hl,.hr{align-items:center;text-align:center}.hr{order:-1;padding-bottom:12px}.hl{padding-bottom:16px}.big{display:none}.photo{order:2;width:260px}.name{font-size:84px}}
+</style>
+<header class="hero" id="top">
+<div class="hl">
+<div class="name">Ruben's</div>
+<div class="big">PORT</div>
+<p>Information Technology student building full-stack web applications, from interface to server, with security in mind.</p>
+<p class="it">Mahasiswa Teknologi Informasi yang membangun aplikasi web fullstack, dari tampilan hingga server, dengan keamanan sebagai prioritas.</p>
+</div>
+
+<!-- ============================================================
+     FOTO UTAMA (bentuk lengkung, di tengah atas)
+     Ganti baris <div class="photo" ...>RS</div> di bawah dengan:
+     <div class="photo"><img src="foto-utama.jpg" alt="Foto Ruben Sibarani"></div>
+     (simpan file foto-utama.jpg di folder yang sama dengan index.html)
+     ============================================================ -->
+<div class="photo"><img src="3.png" alt="Foto Ruben Sibarani"></div>
+<!-- ===== AKHIR FOTO UTAMA ===== -->
+
+<div class="hr">
+<h1>FULL-STACK<br>DEVELOPER</h1>
+<div class="mono">&amp; Cybersecurity Enthusiast_</div>
+<div class="big" style="margin-top:30px">FOLIO</div>
+<div class="soc">
+<a href="#contact" aria-label="Email"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4EFEA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+<a href="#contact" aria-label="Telepon"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4EFEA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+<a href="#contact" aria-label="Lokasi"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4EFEA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
+</div>
+</div>
+</header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:32px}
+.about>div:first-child{display:flex;flex-direction:column;gap:10px}
+.about p{margin:0;max-width:820px}
+.quote{font-family:Caveat,cursive;font-size:28px;line-height:1.1;color:var(--acc);margin-top:4px}
+.pol{width:fit-content;align-self:start;margin-top:8px;justify-self:center;background:#fff;padding:8px 8px 30px;transform:rotate(3deg);box-shadow:0 6px 16px rgba(42,37,34,.15)}
+.pol div{width:170px;height:200px;background:#D6CBBF;display:grid;place-items:center;font-size:12px;color:#4A423C}
+.skills{display:flex;flex-direction:column;gap:14px}
+.pills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.pill{display:flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:10px 16px;font-size:14px;font-weight:500}
+.pill svg{stroke:var(--acc);flex:none}
+.term{background:#2A2522;color:#F4EFEA;border-radius:6px;padding:16px 18px;font:500 13px/1.8 'JetBrains Mono',monospace}
+.term b{color:#9FC9A8;font-weight:500}.term i{color:#D8CFC6;font-style:normal}
+@media(max-width:560px){.about{grid-template-columns:1fr}.pill{padding:9px 12px;font-size:13px}}
+</style>
+<section class="card about" id="about">
+<div>
+<div class="hd"><h2>WHO AM I</h2><div class="lab">SIAPA SAYA</div></div>
+<p>Highly motivated Information Technology student and fullstack developer with a strong interest in cybersecurity. Experienced in building end-to-end web applications, from responsive interfaces with Next.js and JavaScript to robust backend architectures with Laravel/PHP, including database management and API integration with frontend systems and machine learning models. As a cybersecurity enthusiast, I apply secure coding practices and actively sharpen my skills through events such as the Kartika Cyber Hackathon. Structured, detail-oriented, and committed to software operational standards, I am eager to contribute as a Fullstack Developer Intern.</p>
+<p class="it">Mahasiswa Teknologi Informasi dan fullstack developer yang bersemangat, dengan minat besar di bidang keamanan siber. Berpengalaman membangun aplikasi web dari awal sampai akhir, mulai dari antarmuka responsif dengan Next.js dan JavaScript hingga arsitektur backend dengan Laravel/PHP, termasuk pengelolaan database serta integrasi API dengan frontend dan model machine learning. Sebagai cybersecurity enthusiast, saya menerapkan praktik secure coding dan terus mengasah kemampuan lewat kegiatan seperti Kartika Cyber Hackathon. Terstruktur, teliti, dan berpegang pada standar operasional perangkat lunak, saya siap berkontribusi sebagai Fullstack Developer Intern.</p>
+<div class="quote">Build it. Connect it. Ship it.</div>
+</div>
+
+<!-- ============================================================
+     FOTO KEDUA (gaya polaroid, di bagian "Who Am I")
+     Ganti <div>Foto 2</div> di bawah dengan:
+     <img src="foto-2.jpg" alt="Ruben Sibarani">
+     Hasilnya:  <div class="pol"><img src="foto-2.jpg" alt="Ruben Sibarani"></div>
+     (biarkan <div class="pol"> tetap ada — itu bingkai putih polaroidnya)
+     ============================================================ -->
+<div class="pol"><img src="2.jpeg" alt="Ruben Sibarani"></div>
+<!-- ===== AKHIR FOTO KEDUA ===== -->
+</section>
+
+<section class="card skills" id="skills">
+<div class="hd"><h2>SKILLS</h2><div class="lab">KEAHLIAN</div></div>
+<div class="pills" id="pills"></div>
+<div class="term">
+<div><b>ruben@portfolio</b>:~$ cat focus.txt</div>
+<i>Backend web development · API integration · Database · ML model integration</i>
+<div><b>ruben@portfolio</b>:~$ cat stack.txt</div>
+<i>Laravel/PHP · Next.js · Python · Java · JavaScript · SQL · PostgreSQL · Postman</i>
+</div>
+</section>
+
+<style>
+.exp{display:flex;flex-direction:column;gap:16px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.pj{display:flex;flex-direction:column;gap:8px}
+.pj>img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;display:block;background:var(--slot)}
+.shot{aspect-ratio:16/10;background:var(--slot);border-radius:6px;display:grid;place-items:center;overflow:hidden}
+.shot svg{stroke:#F4EFEA}
+.yr{font:400 22px Anton,sans-serif;color:var(--acc)}
+.pj b{font-size:16px;line-height:1.3}
+.pj span{font-size:13px;color:var(--soft)}
+</style>
+<section class="card exp" id="experience">
+<div class="hd"><h2>EXPERIENCE</h2><div class="lab">PENGALAMAN</div></div>
+<div class="g3">
+
+<!-- ===== GAMBAR PROYEK 1: ganti isi <div class="shot">...</div> dengan <img src="proyek-1.jpg" alt="Website English Course"> ===== -->
+<article class="pj">
+<img src="35.png" alt="Website English Course">
+<div class="yr">2025 - Present</div>
+<b>HIMATIF - Competition Division Associate</b>
+</article>
+
+<!-- ===== GAMBAR PROYEK 2: ganti isi <div class="shot">...</div> dengan <img src="proyek-2.jpg" alt="Sistem Catering"> ===== -->
+<article class="pj">
+<img src="5.png" alt="Sistem Catering">
+<div class="yr">2026</div>
+<b>Kartika Cyber Hackathon</b>
+<span>Kartika Cyber Hackathon: "A competition to build cybersecurity solutions for Indonesia"
+I am building a centralized cybersecurity monitoring solution. The system receives alerts from monitoring tools through an API and displays them on a dashboard. Each incident is tracked until it is closed, and response times are measured and reported to leadership.</span>
+</article>
+
+<!-- ===== GAMBAR PROYEK 3: ganti isi <div class="shot">...</div> dengan <img src="proyek-3.jpg" alt="Kartika Cyber Hackathon"> ===== -->
+<article class="pj">
+<img src="4.png" alt="Kartika Cyber Hackathon">
+<div class="yr">2026</div>
+<b>Guest Registration System</b>
+<span>This is a web-based system I built to handle guest registration at wedding events. It lets users create event schedules and manage guest attendance, guest status, the number of guests who arrive, and messages guests want to leave for the hosts.</span>
+</article>
+
+</div>
+</section>
+
+
+<style>
+.certs{display:flex;flex-direction:column;gap:16px}
+.g4{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.g4{gap:12px}.cert{padding:8px 8px 12px}.cert b{font-size:13px}.cert span{font-size:12px}}
+.g4:not(.open) .more{display:none}
+.morebtn{align-self:center;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 24px;border:1.5px solid var(--ink);border-radius:24px;background:none;color:var(--ink);font:700 13px Inter,sans-serif;letter-spacing:1px;cursor:pointer}
+.morebtn:hover{background:var(--ink);color:var(--card)}
+.cert{display:flex;flex-direction:column;gap:6px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:10px 10px 14px}
+.cimg{aspect-ratio:1.414/1;background:var(--slot);border-radius:4px;display:grid;place-items:center;font-size:12px;color:var(--soft);overflow:hidden}
+.cert a{display:block}
+.cimg img,.cert>img{width:100%;aspect-ratio:1.414/1;object-fit:cover;display:block;border-radius:4px}
+.cert b{font-size:15px;line-height:1.3;margin-top:4px}
+.cert span{font-size:13px;color:var(--soft)}
+</style>
+<!-- ============================================================
+     BAGIAN SERTIFIKAT
+     6 kartu pertama selalu tampil. Kartu ke-7 dst. pakai <article class="cert more">
+     supaya tersembunyi sampai tombol "Lihat lainnya" diklik.
+     Tiap kartu ditandai "SERTIFIKAT 1" sampai "SERTIFIKAT 12".
+     ============================================================ -->
+<section class="card certs" id="certificates">
+<div class="hd"><h2>CERTIFICATES</h2><div class="lab">SERTIFIKAT</div></div>
+<div class="g4" id="certgrid">
+<!-- ===== SERTIFIKAT 1: ganti isi <div class="cimg">...</div> dengan <img src="sertifikat-1.jpg" alt="Sertifikat 1"> lalu ubah nama, penerbit dan tahun ===== -->
+<article class="cert">
+<a href="c1.pdf" target="_blank" rel="noopener">
+  <div class="cimg"><img src="c1.jpg" alt="Nama sertifikat"></div>
+</a>
+<b>AWS Certified Developer</b>
+<span>AWS Certified · 2026</span>
+</article>
+<!-- ===== SERTIFIKAT 2: ganti isi <div class="cimg">...</div> dengan <img src="sertifikat-2.jpg" alt="Sertifikat 2"> lalu ubah nama, penerbit dan tahun ===== -->
+<article class="cert">
+<a href="c4.pdf" target="_blank" rel="noopener">
+  <div class="cimg"><img src="c4.jpg" alt="Nama sertifikat"></div>
+</a>
+<b>Certified Security Fundamentals</b>
+<span>CWL · 2026</span>
+</article>
+<!-- ===== SERTIFIKAT 3: ganti isi <div class="cimg">...</div> dengan <img src="sertifikat-3.jpg" alt="Sertifikat 3"> lalu ubah nama, penerbit dan tahun ===== -->
+<article class="cert">
+<a href="c3.pdf" target="_blank" rel="noopener">
+  <div class="cimg"><img src="c3.jpg" alt="Nama sertifikat"></div>
+</a>
+<b>Certified LLM Security Expert</b>
+<span>Red Team Leaders · 2026</span>
+</article>
+<!-- ===== SERTIFIKAT 4: ganti isi <div class="cimg">...</div> dengan <img src="sertifikat-4.jpg" alt="Sertifikat 4"> lalu ubah nama, penerbit dan tahun ===== -->
+<article class="cert">
+<a href="c7.pdf" target="_blank" rel="noopener">
+  <div class="cimg"><img src="c7.jpg" alt="Nama sertifikat"></div>
+</a>
+<b>Certified LLM Security Profesional</b>
+<span>Penerbit · Tahun</span>
+</article>
+<!-- ===== SERTIFIKAT 5: ganti isi <div class="cimg">...</div> dengan <img src="sertifikat-5.jpg" alt="Sertifikat 5"> lalu ubah nama, penerbit dan tahun ===== -->
+<article class="cert">
+<a href="c6.pdf" target="_blank" rel="noopener">
+  <div class="cimg"><img src="c6.jpg" alt="Nama sertifikat"></div>
+</a>
+<b>Classical Cryptography for Beginner</b>
+<span>Cyber Academy Indonesia · 2026</span>
+</article>
+<!-- ===== SERTIFIKAT 6: ganti isi <div class="cimg">...</div> dengan <img src="sertifikat-6.jpg" alt="Sertifikat 6"> lalu ubah nama, penerbit dan tahun ===== -->
+<article class="cert">
+<a href="c5.pdf" target="_blank" rel="noopener">
+  <div class="cimg"><img src="c5.jpg" alt="Nama sertifikat"></div>
+</a>
+<b>Certified Cyber Security Analyst</b>
+<span>CWL · 2026</span>
+</article>
+<!-- ===== SERTIFIKAT 7 (tersembunyi, muncul setelah tombol "Lihat lainnya" diklik): ganti isi <div class="cimg">...</div> dengan <img src="sertifikat-7.jpg" alt="Sertifikat 7"> lalu ubah nama, penerbit dan tahun ===== -->
+<article class="cert more">
+<a href="c2.pdf" target="_blank" rel="noopener">
+  <div class="cimg"><img src="c2.jpg" alt="Nama sertifikat"></div>
+</a>
+<b>Certified Cyber Security Educator Profesional</b>
+<span>Red Team Leaders · 2026</span>
+</article>
+<!-- ===== SERTIFIKAT 8 (tersembunyi, muncul setelah tombol "Lihat lainnya" diklik): ganti isi <div class="cimg">...</div> dengan <img src="sertifikat-8.jpg" alt="Sertifikat 8"> lalu ubah nama, penerbit dan tahun ===== -->
+<article class="cert more">
+<a href="c8.pdf" target="_blank" rel="noopener">
+  <div class="cimg"><img src="c8.png" alt="Nama sertifikat"></div>
+</a>
+<b>OPSWAT Cyber Security Fundamentals</b>
+<span>OPSWAT · 2026</span>
+</article>
+<!-- ===== SERTIFIKAT 9 (tersembunyi, muncul setelah tombol "Lihat lainnya" diklik): ganti isi <div class="cimg">...</div> dengan <img src="sertifikat-9.jpg" alt="Sertifikat 9"> lalu ubah nama, penerbit dan tahun ===== -->
+<article class="cert more">
+<a href="c9.pdf" target="_blank" rel="noopener">
+  <div class="cimg"><img src="c9.jpg" alt="Nama sertifikat"></div>
+</a>
+<b>Kartika Cyber Hackathon</b>
+<span>Codepolitan · 2026</span>
+</article>
+
+</div>
+<!-- Tombol untuk menampilkan / menyembunyikan sertifikat ke-7 dan seterusnya (kartu dengan class "cert more") -->
+<button type="button" class="morebtn" id="certbtn" aria-expanded="false" aria-controls="certgrid">LIHAT LAINNYA · SHOW MORE (6)</button>
+</section>
+<!-- ===== AKHIR BAGIAN SERTIFIKAT ===== -->
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.deg{display:flex;flex-direction:column;gap:4px}
+.deg b{font-size:18px}.deg span{color:var(--soft)}
+.ls{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ls li{display:flex;gap:10px;align-items:center}
+.ls svg{flex:none}
+.ct{background:#2A2522;color:#F4EFEA;display:flex;flex-direction:column;gap:12px}
+.ct .lab{color:#BFB4A9}
+.ct a{color:#F4EFEA}
+.ct .note{font-family:Caveat,cursive;font-size:28px;color:#E7C9A9;transform:rotate(-2deg);align-self:flex-start}
+.ct a.btn{align-self:flex-start;margin-top:6px;background:#F4EFEA;color:#2A2522;border-radius:24px;padding:14px 24px;font-size:13px;font-weight:700;letter-spacing:1px}
+.ct a.btn:hover{background:#E7C9A9}
+footer{text-align:center;color:var(--soft);font-size:12px;letter-spacing:1px;padding-top:4px}
+</style>
+<section class="card" id="education">
+<div class="two">
+<div style="display:flex;flex-direction:column;gap:12px">
+<div class="hd"><h2>EDUCATION</h2><div class="lab">PENDIDIKAN</div></div>
+<div class="deg">
+<b>D3 Information Technology</b>
+<span>D3 Teknologi Informasi · Institut Teknologi Del · present / sekarang</span>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<div class="hd"><h2>LANGUAGE</h2><div class="lab">BAHASA</div></div>
+<ul class="ls">
+<li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3F6B4F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Bahasa Indonesia</li>
+<li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3F6B4F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>English</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="card ct" id="contact">
+<div class="hd"><h2>LET'S WORK TOGETHER</h2><div class="lab">MARI BEKERJA SAMA</div></div>
+<div class="note">Open for Backend Web Developer internships!</div>
+<ul class="ls">
+<li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><a href="mailto:rubensibarani04@gmail.com">rubensibarani04@gmail.com</a></li>
+<li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+6285260441180">+62 852-6044-1180</a></li>
+<li><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Medan, Sumatera Utara</li>
+</ul>
+<a class="btn" href="mailto:rubensibarani04@gmail.com">CONTACT ME · HUBUNGI SAYA</a>
+</section>
+
+<footer>© 2026 RUBEN SIBARANI · BACKEND WEB DEVELOPER</footer>
+</div>
+
+<script>
+{
+const S=['Project Manager','Python','Next.js','PHP','SQL','PostgreSQL','MS Office','Java','Postman','JavaScript'];
+const ic='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>';
+document.getElementById('pills').innerHTML=S.map(s=>`<div class="pill">${ic}${s}</div>`).join('');
+const cg=document.getElementById('certgrid'),cb=document.getElementById('certbtn');
+const n=cg.querySelectorAll('.more').length;
+if(!n)cb.hidden=true;
+cb.textContent=`LIHAT LAINNYA · SHOW MORE (${n})`;
+cb.addEventListener('click',()=>{const o=cg.classList.toggle('open');cb.setAttribute('aria-expanded',o);cb.textContent=o?'TUTUP · SHOW LESS':`LIHAT LAINNYA · SHOW MORE (${n})`;if(!o)document.getElementById('certificates').scrollIntoView({behavior:'smooth'});});
+}
+</script>
+</body>
+</html>
